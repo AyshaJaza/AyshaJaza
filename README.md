@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aysha Jaza! 👋
 
-<!--
-**AyshaJaza/AyshaJaza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc (Hons) Software Engineering Student at the University of Stirling.
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Technology and Problem-Solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently developing my skills in programming, databases and web development.
+
+🏅 AWS Academy Graduate – Machine Learning Foundations.
+
+🤝 Always eager to learn, collaborate and explore new technologies.
+
+## Technical Skills
+- Python
+- Java
+- SQL
+- HTML & CSS
+- JavaScript
+- Git & GitHub
+
+## Connect with Me
+- LinkedIn: https://www.linkedin.com/in/aysha-jaza-792b4b331/ 
